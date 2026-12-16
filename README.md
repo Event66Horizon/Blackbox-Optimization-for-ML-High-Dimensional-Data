@@ -14,7 +14,7 @@ In each **outer round**, the model receives 100 distinct, high-scoring inputs. I
 
 Each stage produces 20 final proposals per input. The highest-ranked valid proposal for each input advances to the next stage. The outer loop pools the 10,000 proposals, removes duplicates and known sequences, and evaluates up to 1,000 new sequences in proxy rank order. These scores enter the archive used for the next round of fine-tuning. Each method maintains its own archive after initialization.
 
-The directory name **10055** denotes 100 inputs, five refinement stages per round and five planned outer rounds. Each method follows a single trajectory with base seed 0. Later rounds build on earlier rounds.
+The directory name **10055** denotes 100 inputs, five refinement stages per round and five outer rounds. Each method follows a single trajectory with base seed 0. Later rounds build on earlier rounds.
 
 | Method | What changes during candidate generation |
 | --- | --- |
@@ -30,7 +30,7 @@ The [population sweep](results/population_sweep/summary.csv) compared 16, 20, 24
 
 ## Results
 
-The [five-round comparison](results/10055/comparison/comparison.csv) covers SFT-only and the three soft-prompt methods. [Guided-ES results](results/10055/guided_es/round_metrics.csv) are recorded separately by round. Feasibility is measured over all new queries. The mean score includes only feasible sequences. The high-score threshold of 0.1875 was chosen after inspecting the scores.
+All five methods completed five rounds. The [comparison](results/10055/comparison/comparison.csv) includes the full runs and two ways to match the query budget. The [round-level data](results/10055/comparison/five_rounds_detail.csv) show when improvements occurred. Feasibility is measured over all new queries. The mean score includes only feasible sequences. The high-score threshold of 0.1875 was chosen after inspecting the scores.
 
 | Method | New queries | Feasible | Mean feasible score | Best score | Score ≥ 0.1875 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -38,10 +38,13 @@ The [five-round comparison](results/10055/comparison/comparison.csv) covers SFT-
 | Fixed | 5,000 | 82.22% | 0.093271 | 0.25 | 184 |
 | Diag | 5,000 | 82.24% | 0.097041 | 0.1875 | 417 |
 | Diag-VR | 5,000 | 80.26% | 0.095000 | 0.1875 | 22 |
+| Guided-ES | 5,000 | 77.32% | 0.084365 | 0.28125 | 117 |
 
-Among the prompt methods, Fixed found the highest-scoring individual sequence. Diag found the most sequences at or above the threshold, although all 417 of them scored exactly 0.1875.
+Guided-ES found the highest individual score, **0.28125**, at query 4,933. It reached that score once. Of its 117 qualifying sequences, 110 appeared in round five. Its mean score among feasible sequences was the lowest of the five methods. Diag achieved the highest feasible mean and found 417 qualifying sequences, all scoring exactly 0.1875.
 
-SFT-only produced 4,805 new queries. Comparing the first 4,805 queries gives SFT-only and Diag 428 and 363 qualifying sequences, respectively. Matching the number of queries **within each round** gives 428 and 416. The difference arises because many qualifying sequences appeared late in the run. These comparisons use the recorded order of queries and do not retrain the models under a smaller budget.
+SFT-only produced 4,805 new queries. Comparing the first 4,805 queries gives SFT-only and Diag 428 and 363 qualifying sequences, respectively. Matching the number of queries **within each round** gives 428 and 416. The difference arises because many qualifying sequences appeared late in the run. For Guided-ES, the first 4,805 queries miss the best sequence and give a maximum of 0.1875. Taking the first 815, 1,000, 1,000, 1,000 and 990 queries from successive rounds retains that sequence. Fixed has the highest maximum under the first comparison and Guided-ES under the second. Both comparisons select from recorded runs without retraining under a smaller budget.
+
+[Guidance diagnostics](results/10055/guided_es/guidance_by_round.csv) cover the 300 updates after warm-up across 25 refinement stages. The ratio of sampling variance inside the historical subspace to variance outside it averaged 1.074 and peaked at 1.507, below the allowed maximum of 4.
 
 The evidence is limited to one synthetic task and one base seed. It does not establish robustness across seeds or transfer to real molecular datasets. Guided-ES also changes the intervention point and dimensionality, so its comparison with prompt search cannot isolate the effect of historical guidance.
 
@@ -53,7 +56,7 @@ The evidence is limited to one synthetic task and one base seed. It does not est
 | [Prompt search](llome/bbo_baseline/) | Fixed and learned Gaussian optimizers, candidate generation and evaluation. |
 | [Guided-ES](ES_adaptive/bbo_baseline/history_es.py) | Weight-space parameterization, direction history and adaptive sampling. |
 | [Colab notebooks](notebooks/) | Experiment cells for parameter selection, Diag-VR, SFT-only and Guided-ES. |
-| [Main results](results/10055/) | One directory per method with a `round_metrics.csv` file. The `comparison` directory contains the four-method budget analysis. |
+| [Main results](results/10055/) | One directory per method with a `round_metrics.csv` file. The `comparison` directory contains the five-method budget analysis. |
 | [Evaluation checks](submission_eval/) | Additional diagnostics on the synthetic task and checks of the sampling procedure. |
 
 The CSV summaries can be inspected directly. Some notebooks depend on local model checkpoints and Colab archives that are excluded from version control.
