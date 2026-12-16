@@ -59,7 +59,7 @@ The evidence is limited to one synthetic task and one base seed. It does not est
 | [Main results](results/10055/) | One directory per method with a `round_metrics.csv` file. The `comparison` directory contains the five-method budget analysis. |
 | [Evaluation checks](submission_eval/) | Additional diagnostics on the synthetic task and checks of the sampling procedure. |
 
-The CSV summaries can be inspected directly. Some notebooks depend on local model checkpoints and Colab archives that are excluded from version control.
+The [final ZIP archives](https://github.com/Event66Horizon/Blackbox-Optimization-for-ML-High-Dimensional-Data/releases/tag/experiment-archives-v1) contain all five rounds for each method. The [results index](results/) pairs each download with its CSV summary. Other checkpoints and intermediate archives are excluded from version control.
 
 ## Contribution
 
