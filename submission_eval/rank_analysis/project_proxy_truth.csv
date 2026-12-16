@@ -1,0 +1,10 @@
+method,outer,selected,feasible,distinct_true,rho_feasible,source
+fixed,1,1000,757,5,-0.0037735246229774265,fixed_outer01_complete_resume.zip
+diagonal,1,1000,738,5,0.02036351688289326,diagonal_outer01_complete_resume.zip
+diagonal_vr,1,1000,742,6,-0.05185338578078475,diagonal_vr_outer01_complete_resume.zip
+fixed,2,1000,826,5,0.07597518049415514,fixed_outer02_complete_resume.zip
+diagonal,2,1000,848,6,0.12394795275564299,diagonal_outer02_complete_resume.zip
+diagonal_vr,2,1000,784,6,0.11203978293162978,diagonal_vr_outer02_complete_resume.zip
+fixed,3,1000,857,6,0.11020770619220266,fixed_outer03_complete_resume.zip
+diagonal,3,1000,879,10,0.15110711824693893,diagonal_outer03_complete_resume.zip
+diagonal_vr,3,1000,767,6,0.1478253028557149,diagonal_vr_outer03_complete_resume.zip

@@ -1,0 +1,26 @@
+{
+  "methods": [
+    "prompt_pair",
+    "prompt_guided",
+    "weight_pair",
+    "weight_guided"
+  ],
+  "random_seed": 0,
+  "input_sequences": 100,
+  "outer_rounds": 5,
+  "refinement_rounds": 5,
+  "search_steps_per_refinement": 16,
+  "inner_calls_per_refinement": 320,
+  "optimization_input_batch": 4,
+  "total_search_stages": 100,
+  "total_training_stages": 16,
+  "per_refinement_generations": {
+    "inner": 5120,
+    "diagnostics": 800,
+    "final": 2000
+  },
+  "total_generated_sequence_records": 792000,
+  "truth_cap_per_method_per_outer": 1000,
+  "total_truth_cap": 20000,
+  "note": "Round 1 reuses the supplied SFT checkpoint; later rounds train on each method own accumulated labels. Generation counts include duplicates/invalid outputs. Initial data collection and validation are separate costs."
+}

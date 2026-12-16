@@ -1,0 +1,16 @@
+{
+  "python": "3.15.0",
+  "sha256": "2d49575cdca380371bc19ffc3908fb1d3e74703b0256e56da25485320cfa1f41",
+  "draws": 721,
+  "accepted": 256,
+  "initial_excluded": 54782,
+  "known": 14595,
+  "archived_candidate_sequences": 51474,
+  "distinct_test_sequences": 768,
+  "input_calls": 721,
+  "edit_calls": 18131,
+  "infeasible_edit": 6886,
+  "equal_control": 248,
+  "no_pair": 465,
+  "lower_control": 8
+}

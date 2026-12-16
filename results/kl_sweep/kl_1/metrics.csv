@@ -1,0 +1,2 @@
+kl,queries,source,seconds,mean_kl,mean_fraction,sigma_min,sigma_max,common_k,best_new_at_k,top10_at_k,feasible_at_k
+1.0,181,new,4400.142987457,0.5183720715680923,0.421875,0.08427801728248596,0.11245371401309967,144,0.09375,0.075,0.8472222222222222

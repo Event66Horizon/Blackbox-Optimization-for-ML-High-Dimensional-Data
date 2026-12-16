@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "source_archive": "llome_bbo_results.zip",
+  "source_sha256": "b9a1b607d074f787c2df378ae9715a06d63022c1a653b9e3255735580c34e146",
+  "oracle_state_id": "9e62d879a1e6f385053d61ea6f97d8d6d3933c416fc1bad557d49382233376ca",
+  "initial_validation": {
+    "checked": 2165,
+    "mismatches": 0,
+    "state_id": "9e62d879a1e6f385053d61ea6f97d8d6d3933c416fc1bad557d49382233376ca"
+  },
+  "corrections": {
+    "no_prompt": {
+      "selected_candidates_unchanged": true,
+      "evaluated": 14,
+      "changed_scores": 12,
+      "archived_best_new_score": 0.00390625,
+      "corrected_best_new_score": 0.0625
+    },
+    "initial": {
+      "selected_candidates_unchanged": true,
+      "evaluated": 25,
+      "changed_scores": 21,
+      "archived_best_new_score": 0.00390625,
+      "corrected_best_new_score": 0.0625
+    },
+    "final": {
+      "selected_candidates_unchanged": true,
+      "evaluated": 23,
+      "changed_scores": 20,
+      "archived_best_new_score": 0.00390625,
+      "corrected_best_new_score": 0.0625
+    }
+  },
+  "trained_again": false,
+  "searched_again": false,
+  "raw_candidates_unchanged": true,
+  "original_truth_location": "outputs/fixed_gaussian_s0/superseded_truth/",
+  "experimental_candidate_evaluations": 62,
+  "repair_label_recomputations": 8660,
+  "repair_candidate_recomputations": 62,
+  "note": "Restored concrete function verified against all initial labels. Exact cause of archived cross-environment discrepancy has not been established. No additional candidates selected."
+}

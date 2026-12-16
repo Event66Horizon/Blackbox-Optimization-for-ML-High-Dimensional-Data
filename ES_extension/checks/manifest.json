@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "methods": [
+      "weight_guided",
+      "prompt_guided",
+      "weight_pair",
+      "prompt_pair"
+    ],
+    "input_sequences": 2,
+    "refinement_rounds": 1,
+    "outer_rounds": 1,
+    "search_steps": 2,
+    "directions": 6,
+    "seed_batch_size": 1,
+    "samples_per_seed": 1,
+    "final_repeats": 1,
+    "truth_budget": 2,
+    "train_epochs": 1,
+    "train_batch_size": 8,
+    "dimension": 32,
+    "prompt_length": 8,
+    "max_new_tokens": 160,
+    "seed": 0,
+    "device": "cpu"
+  },
+  "plan": {
+    "methods": [
+      "weight_guided",
+      "prompt_guided",
+      "weight_pair",
+      "prompt_pair"
+    ],
+    "random_seed": 0,
+    "input_sequences": 2,
+    "outer_rounds": 1,
+    "refinement_rounds": 1,
+    "search_steps_per_refinement": 2,
+    "inner_calls_per_refinement": 12,
+    "optimization_input_batch": 1,
+    "total_search_stages": 4,
+    "total_training_stages": 0,
+    "per_refinement_generations": {
+      "inner": 12,
+      "diagnostics": 4,
+      "final": 2
+    },
+    "total_generated_sequence_records": 72,
+    "truth_cap_per_method_per_outer": 2,
+    "total_truth_cap": 8,
+    "note": "Round 1 reuses the supplied SFT checkpoint; later rounds train on each method own accumulated labels. Generation counts include duplicates/invalid outputs. Initial data collection and validation are separate costs."
+  },
+  "checkpoint_sha256": "eb249b3bf011e42aebf42975a74aa9ff280556e4a0a0e5c518e6097b82dc771b",
+  "oracle_state_id": "9e62d879a1e6f385053d61ea6f97d8d6d3933c416fc1bad557d49382233376ca",
+  "input_sha256": {
+    "labeled.jsonl": "38e9c93ec55a9eb16b988049dedf17ee1dba10ff0f678f80cd72f236feaba1f2",
+    "train_pairs.jsonl": "de900c74dc8faa91dee4971085ae6b7653b8bd9538ba34c747b56fd293cfec53",
+    "valid_pairs.jsonl": "b28dbf43f67d78a6d42382693f9afac2d7fef1f42388ed72c4c52c494e87a46e"
+  },
+  "code_sha256": {
+    "__init__.py": "d0529f32f2fa47b04911afadbefdab6ff73005fb0012e407784dea05879b6204",
+    "__main__.py": "84f4cd70d85f39145628a4801e8740455695946358ce40d74efc1d88f3ff6941",
+    "adaptive.py": "2505033b50ab144eea389612c3ce8374a86914a68234932bdf0b9c2a2c14d8b1",
+    "adaptive_vr.py": "1756f208e3d2cfd6b98dfe04862cb48d159e966fa0485967dd1ca0d00beb2afc",
+    "compare.py": "c9daa2f33ccf7fd0367ba6b005179dbec1993b35ac4e1255abdc42735b0a4dd8",
+    "core.py": "facd022808a1c0b14e34824980656766ea51cbb4d17a592874ac9cd0d78db5f7",
+    "data.py": "d39d10769ed2ad501621ab0b1729c2f93e87711a9dea376abd030d98bc1f316e",
+    "evaluate.py": "92eead697b6505555a9fd702af2c5d1ce2bf2aa4a31f1102f38c267059f406d9",
+    "io.py": "90d59594870083d47472f116f393b3b264702860b42c1c60b9e137afdab98dc4",
+    "live.py": "6f710d1937212dd01ce6e720d53e32f3dcbc8231c1bde77c2c2b1198a7e7d40e",
+    "lm.py": "be8f73cc6ea7e062a4bde72e5438b4ae64f463959e2cca2aca90b4b5892bbe40",
+    "oracle.py": "9cfb02f7267797140ab6a04c00df900e91a169217358ad8686583627a8f5dc22",
+    "population.py": "5b43cd364a794df951731e05c62b3cb362d9605235ca38d4ae320c8317308d47",
+    "provenance.py": "3c7de2be5e09bb47603afd49bd068d2f823ed7454aaf9179ee5f2f94c08e0c7f",
+    "repair.py": "0b59201ddbb52bc1f38cd2d89a74d5305f1ea79f25139adf847c012fe3077234",
+    "search.py": "7db83f073cc0896423d1050739833383213263d7db7ac26cb61e9d5086ba0e65",
+    "subspace.py": "1016aeb1d2b7ca73296e18deca7b2c1116da135711ddba7af62cde44d9e73a13",
+    "suite.py": "bf8677d867dea778ca7fd36c95104fb1dfae34ee32fc8969c7af5c374370250f",
+    "train.py": "64b98e55fa45afb5963f634a1ac80eba54bac2b8c366d4c08a06208440c19b57",
+    "workflow.py": "0ecc6e84ce00130a93a90ff1dff22aecd6e42577dcf2b5bc7eeb2502060c7d7e"
+  },
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "1.26.4",
+    "transformers": "4.41.2",
+    "cma": "4.4.4"
+  },
+  "hardware": "cpu"
+}

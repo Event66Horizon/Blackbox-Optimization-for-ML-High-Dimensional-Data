@@ -1,0 +1,22 @@
+{
+  "arm": "initial",
+  "requested_budget": 32,
+  "new_oracle_calls": 25,
+  "unused_budget": 7,
+  "feasible_count": 21,
+  "feasibility_rate": 0.84,
+  "best_new_score": 0.0625,
+  "best_initial_score": 0.0625,
+  "best_after_evaluation": 0.0625,
+  "improvement_over_initial": 0.0,
+  "oracle_state_id": "9e62d879a1e6f385053d61ea6f97d8d6d3933c416fc1bad557d49382233376ca",
+  "oracle_validation": {
+    "checked": 2165,
+    "mismatches": 0,
+    "state_id": "9e62d879a1e6f385053d61ea6f97d8d6d3933c416fc1bad557d49382233376ca"
+  },
+  "validation_recomputations": 2165,
+  "evaluator": "frozen-ehrlich-python-v1",
+  "legacy_run_without_state_id": true,
+  "selection": "Highest proxy score, unique syntax-valid sequences, excluding initial data; no truth-based selection."
+}

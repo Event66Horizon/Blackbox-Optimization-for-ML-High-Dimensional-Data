@@ -1,0 +1,3 @@
+﻿run,method,seed,inner_objective_calls,elapsed_seconds,proxy_mean,syntax_valid_rate,final_generated,requested_truth_budget,actual_truth_queries,feasible_count,feasibility_rate,best_new_score,best_after_evaluation,improvement_over_initial,common_truth_budget,common_budget_feasible,common_budget_best_new,common_budget_best_after,sigma_min,sigma_max,sigma_axis_ratio
+outputs/fixed_compare_s0,fixed,0,320,646.4128677209999,-0.9885535553912632,0.984375,64,32,23,20,0.8695652173913043,0.0625,0.0625,0.0,12,11,0.0625,0.0625,0.10000000149011612,0.10000000149011612,1.0
+outputs/diagonal_compare_s0,diagonal,0,320,653.153316705,-0.9530875750933774,0.984375,64,32,12,11,0.9166666666666666,0.0625,0.0625,0.0,12,11,0.0625,0.0625,0.06525693088769913,0.11798767745494843,1.808048215721236

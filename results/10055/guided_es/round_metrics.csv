@@ -1,0 +1,5 @@
+method,outer_round,oracle_queries,feasible_count,feasibility_rate,mean_feasible_score,best_new_score,best_score_to_date,scores_at_least_0_1875
+guided_es,1,1000,752,0.752,0.0534408244680851,0.09375,0.09375,0
+guided_es,2,1000,773,0.773,0.06088292367399741,0.09375,0.09375,0
+guided_es,3,1000,792,0.792,0.08151830808080808,0.140625,0.140625,0
+guided_es,4,1000,798,0.798,0.09705905388471178,0.1875,0.1875,7

@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "no_prompt": {
+      "proxy_mean": -0.8636709815909853,
+      "syntax_valid_rate": 0.984375,
+      "generated_sequences": 64
+    },
+    "initial": {
+      "proxy_mean": -2.5238445743452758,
+      "syntax_valid_rate": 0.953125,
+      "generated_sequences": 64
+    },
+    "final": {
+      "proxy_mean": -0.9885535553912632,
+      "syntax_valid_rate": 0.984375,
+      "generated_sequences": 64
+    }
+  },
+  "inner_objective_calls": 320,
+  "total_objective_calls": 332,
+  "generated_sequences": 5312,
+  "generated_tokens": 345177,
+  "inner_oracle_calls": 0,
+  "elapsed_seconds": 649.989630686
+}

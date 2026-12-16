@@ -1,0 +1,6 @@
+method,outer_round,oracle_queries,feasible_count,feasibility_rate,mean_feasible_score,best_new_score,best_score_to_date,scores_at_least_0_1875
+diagonal_vr,1,1000,742,0.742,0.05570881064690027,0.09375,0.09375,0
+diagonal_vr,2,1000,784,0.784,0.07142857142857142,0.140625,0.140625,0
+diagonal_vr,3,1000,767,0.767,0.09309810951760104,0.140625,0.140625,0
+diagonal_vr,4,1000,860,0.86,0.11999454941860466,0.1875,0.1875,1
+diagonal_vr,5,1000,860,0.86,0.12708938953488372,0.1875,0.1875,21

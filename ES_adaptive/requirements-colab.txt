@@ -1,0 +1,7 @@
+# For the supplied snapshot only. The Colab GPU runtime provides torch and standard dependencies.
+numpy==1.26.4
+transformers==4.41.2
+huggingface-hub==0.36.2
+tokenizers==0.19.1
+cma==4.4.4
+safetensors>=0.4.3,<1

@@ -1,0 +1,9 @@
+{
+  "num_states": 32,
+  "dim": 32,
+  "num_motifs": 4,
+  "motif_length": 4,
+  "quantization": 4,
+  "noise_std": 0.0,
+  "random_seed": 1
+}

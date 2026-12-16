@@ -1,0 +1,4 @@
+# Preserve byte-level hashes used by the experiment manifests.
+*.json -text
+*.jsonl -text
+*.safetensors binary

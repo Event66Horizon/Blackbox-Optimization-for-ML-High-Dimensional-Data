@@ -1,0 +1,43 @@
+# Local environments and caches
+/.uv-python/
+/.uv-cache/
+**/.venv*/
+**/__pycache__/
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+**/hf_cache/
+*.py[cod]
+*.log
+*.tmp
+.env
+.env.*
+
+# Local course materials and third-party checkout
+/Spotify*/
+/Spring*Town*Hall.pdf
+/ML-HD-DM-LIST-2026.pdf
+/holo-bench/
+
+# Original Colab archives and model files stay local
+/bundles/
+/notebooks/rebuilt/
+*.zip
+*.safetensors
+!/ES_adaptive/basis/delta.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+**/colab_sft_checkpoint/
+
+# Manuscript, artwork and paper build tools stay local
+/Project2_Chinese/
+/Project2_Chinese*.pdf
+/Project2_English/
+/Project2_English*.pdf
+/Project2_*.png
+/paper_build/
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz

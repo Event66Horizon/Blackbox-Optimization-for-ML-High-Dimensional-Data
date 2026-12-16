@@ -1,0 +1,4 @@
+﻿arm,generated,syntax_valid,unique_valid,novel_unique,evaluated,known_generated,exact_input_copies,proxy_mean,valid_only_proxy_mean,archived_truth_mismatches,reference_feasible,reference_best_new,reference_mean_feasible,reference_improved,reference_matched_best
+no_prompt,64,63,27,14,14,49,1,-0.8636709815909853,-0.08372925114004857,12,12,0.0625,0.05859375,0,9
+initial,64,61,37,25,25,31,0,-2.5238445743452758,-0.18895168455897784,21,21,0.0625,0.05654761904761905,0,13
+final,64,63,39,23,23,34,2,-0.9885535553912632,-0.21059408801652135,20,20,0.0625,0.0578125,0,15

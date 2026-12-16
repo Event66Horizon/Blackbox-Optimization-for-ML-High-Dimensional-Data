@@ -1,0 +1,13 @@
+{
+  "layer": "gpt_neox.layers.5.attention.dense.weight",
+  "reference_snapshot": "e93a9faa9c77e5d09219f6c868bfc7a1bd65593c",
+  "reference_sha256": "3da388330e4549156d76b58d6d268c63cd005e9336b4f4d2d378421e7b7a33fd",
+  "initial_checkpoint": "eb249b3bf011e42aebf42975a74aa9ff280556e4a0a0e5c518e6097b82dc771b",
+  "dtypes": [
+    "torch.float16",
+    "torch.bfloat16"
+  ],
+  "note": "Cached reference, exact base revision of SFT was not recorded.",
+  "sha256": "3c3be20e1431904a4c31eb9fc56bab6337eb4cea8749d266e09be9e0681d3fcb",
+  "delta_energy_share": 0.5261008175850971
+}

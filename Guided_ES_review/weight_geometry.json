@@ -1,0 +1,34 @@
+{
+  "weight": "gpt_neox.layers.5.attention.dense.weight",
+  "reference_folder": "e93a9faa9c77e5d09219f6c868bfc7a1bd65593c",
+  "tuned_folder": "colab_sft_checkpoint",
+  "dtypes": [
+    "torch.float16",
+    "torch.bfloat16"
+  ],
+  "torch": "2.6.0+cpu",
+  "random_seed": 0,
+  "warning": "Base revision of the original SFT run is not pinned. In-sample reconstruction, not performance.",
+  "native": {
+    "relative_gap": 0.08478725327109095,
+    "random32": 0.00013481433947158393,
+    "best_k": {
+      "1": 0.07384122270390032,
+      "4": 0.21873310283950265,
+      "8": 0.32686622520107356,
+      "16": 0.427538296257172,
+      "32": 0.5261008175850971
+    }
+  },
+  "matched_bf16": {
+    "relative_gap": 0.08476782433658969,
+    "random32": 0.0001343255386273059,
+    "best_k": {
+      "1": 0.07382885159030016,
+      "4": 0.21882834866719506,
+      "8": 0.3270453224356344,
+      "16": 0.42772346024106095,
+      "32": 0.5262920806312279
+    }
+  }
+}

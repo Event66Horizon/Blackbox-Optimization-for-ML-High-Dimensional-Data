@@ -1,0 +1,4 @@
+{"space": "WeightObjective", "step": 1, "guide_rank": 0, "equal_pair_fraction": 0.7, "gradient_norm": 0.017505471082863214, "objective_calls": 20}
+{"space": "WeightObjective", "step": 2, "guide_rank": 1, "equal_pair_fraction": 0.9, "gradient_norm": 0.1320205894450537, "objective_calls": 40}
+{"space": "SoftPromptObjective", "step": 1, "guide_rank": 0, "equal_pair_fraction": 0.7, "gradient_norm": 0.0587399548828844, "objective_calls": 20}
+{"space": "SoftPromptObjective", "step": 2, "guide_rank": 1, "equal_pair_fraction": 0.9, "gradient_norm": 0.130880620776406, "objective_calls": 40}

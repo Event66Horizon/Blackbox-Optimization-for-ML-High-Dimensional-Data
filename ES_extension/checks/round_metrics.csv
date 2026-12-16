@@ -1,0 +1,5 @@
+﻿method,outer_round,new_oracle_calls,cumulative_new_oracle_calls,requested_truth_budget,cumulative_inner_objective_calls,cumulative_search_seconds,cumulative_training_seconds,best_after_evaluation,initial_best,improvement_over_initial,feasible_count,candidate_records,unique_novel_candidates,inner_objective_calls,inner_oracle_calls,search_seconds,training_seconds,train_pairs,lineage_unique_final
+weight_guided,1,0,0,2,12,36.95610600002692,0.0,0.0625,0.0625,0.0,0,2,0,12,0,36.95610600002692,0.0,12000,2
+prompt_guided,1,0,0,2,12,13.3307741000026,0.0,0.0625,0.0625,0.0,0,2,0,12,0,13.3307741000026,0.0,12000,2
+weight_pair,1,0,0,2,12,13.205168100015726,0.0,0.0625,0.0625,0.0,0,2,0,12,0,13.205168100015726,0.0,12000,2
+prompt_pair,1,0,0,2,12,34.165420100005576,0.0,0.0625,0.0625,0.0,0,2,0,12,0,34.165420100005576,0.0,12000,2

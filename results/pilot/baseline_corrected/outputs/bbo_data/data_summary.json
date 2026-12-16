@@ -1,0 +1,28 @@
+{
+  "task_id": "0dd999590eef6b5878a77c019ca0afd56d7748bc2225847b8fb2d0236399756e",
+  "oracle_calls": 20000,
+  "unique_sequences": 2165,
+  "feasible_sequences": 1333,
+  "train_pairs": 35178,
+  "valid_pairs": 3900,
+  "seed_count": 4,
+  "best_initial_score": 0.0625,
+  "arguments": {
+    "command": "prepare",
+    "output": "outputs/bbo_data",
+    "num_states": 32,
+    "length": 32,
+    "motifs": 4,
+    "motif_length": 4,
+    "quantization": 4,
+    "population": 1000,
+    "generations": 20,
+    "neighbors": 30,
+    "seeds": 4,
+    "seed": 0,
+    "task_seed": 0,
+    "mutation_prob": 0.005,
+    "max_distance": 0.25
+  },
+  "validation_note": "Inputs disjoint; targets may overlap. Diagnostic split only."
+}
