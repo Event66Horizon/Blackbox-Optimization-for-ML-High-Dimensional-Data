@@ -60,4 +60,4 @@ The CSV summaries can be inspected directly. Some notebooks depend on local mode
 
 ## Contribution
 
-Haoyang Xie completed the project individually, including data preparation, model fine-tuning, optimizer implementation, experimental design and evaluation. The implementation builds on [LLOME](https://github.com/prescient-design/llome) and [Holo](https://github.com/prescient-design/holo-bench). The project extensions include the paired variance-reduction estimator in Diag-VR and the combination of a fine-tuning-derived weight basis with adaptive history guidance in Guided-ES.
+I completed the project individually, including data preparation, model fine-tuning, optimizer implementation, experimental design and evaluation. The implementation builds on [LLOME](https://github.com/prescient-design/llome) and [Holo](https://github.com/prescient-design/holo-bench). The project extensions include the paired variance-reduction estimator in Diag-VR and the combination of a fine-tuning-derived weight basis with adaptive history guidance in Guided-ES.
