@@ -1,6 +1,6 @@
 # Black-box sequence optimization with a language model
 
-**Haoyang Xie · Columbia University · IEOR E6617 · Project 2 · Fall 2026**
+**Columbia University · IEOR E6617 · Project 2 · Fall 2026**
 
 Can learning where to search help a language model find better sequences under a fixed evaluation budget? This project replaces the reinforcement learning step in the inner loop of [LLOME](https://arxiv.org/abs/2410.22296) with Gaussian black-box optimization. It compares three soft-prompt search methods, an approach that perturbs model weights, and a fine-tuning baseline that skips search.
 
